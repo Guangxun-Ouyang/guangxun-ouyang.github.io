@@ -93,7 +93,8 @@ Teaching Assistant for Jieshuang He
 
 ## Professional Service
 
-- First-Year Cohort Representative, University of Wisconsin–Madison, 2025–2026
+- WIDE Professional Development, University of Wisconsin–Madison, 2026-2027
+- WEGO Cohort Representative, University of Wisconsin–Madison, 2025–2027
 - Student Ambassador, Yale Visiting International Student Program, 2021–2022
 
 ## Skills and Languages
