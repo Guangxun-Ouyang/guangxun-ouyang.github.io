@@ -11,7 +11,7 @@ Welcome to my website!
 
 I am a second-year PhD student in Economics at the [University of Wisconsin–Madison](https://econ.wisc.edu/).
 
-My research interests lie at the intersection of labor and experimental economics. I am particularly interested the role of information frictions in labor market inequality and worker–firm sorting. My current research examines inaccurate belief underlying gender discrimination in hiring and the equilibrium effects of pay transparency on job search. More broadly, I am interested in combining information experiments with structural estimation to inform the design of information disclosure policies.
+My research interests lie at the intersection of labor and experimental economics, with a particular focus on the role of information frictions and biased beliefs in labor market inequality and worker–firm sorting. More broadly, I am interested in combining information experiments with structural estimation to inform the design of information disclosure policies.
 
 Prior to joining Wisconsin, I received my MA in Economics from Columbia University in 2024 and my BBA in Applied Economics with First Class Honours from The Chinese University of Hong Kong, Shenzhen in 2023. I also spent the 2021–2022 academic year as a visiting student at Yale University.
 
