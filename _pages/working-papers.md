@@ -7,7 +7,7 @@ author_profile: true
 
 **Exploiting Fairness Wiggle Room: Implicit Gender Discrimination against Females**
 
-Master's Thesis
+Master's Thesis (Latest Version March 2026)
 
 <details>
   <summary style="cursor: pointer"><strong>Abstract</strong></summary>
