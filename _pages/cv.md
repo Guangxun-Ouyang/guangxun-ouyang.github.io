@@ -85,11 +85,10 @@ Principle of Macroeconomics, Fall 2026<br>
 
 **Columbia University**<br>
 Introduction to Econometrics, Fall 2024<br>
-Teaching Assistant for Sandra Black · Teaching evaluation 4.75/5
+Teaching evaluation 4.75/5
 
 **The Chinese University of Hong Kong, Shenzhen**<br>
 Intermediate Microeconomics, Spring 2023<br>
-Teaching Assistant for Jieshuang He
 
 ## Professional Service
 
