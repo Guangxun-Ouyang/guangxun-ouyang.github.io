@@ -70,5 +70,5 @@ Visiting International Student Program, 2021–2022
 
 ## Skills and Languages
 
-- **Programming and data analysis** — Julia, Python, R, MATLAB, Stata, oTree, Qualtrics
+- **Programming** — Julia, Python, R, MATLAB, Stata, oTree, Qualtrics
 - **Languages** — Chinese (native), English (fluent)
