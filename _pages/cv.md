@@ -7,12 +7,11 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
-
-{% assign cv_pdf = site.static_files | where: "path", "/files/Guangxun-Ouyang-CV.pdf" | first %}
-{% if cv_pdf %}
-<p><a class="btn btn--primary" href="{{ cv_pdf.path | relative_url }}">Download CV (PDF)</a></p>
-{% endif %}
+<a href="/files/Guangxun-Ouyang-CV.pdf"
+   target="_blank"
+   class="btn btn--primary">
+   Download CV (PDF)
+</a>
 
 ## Education
 
