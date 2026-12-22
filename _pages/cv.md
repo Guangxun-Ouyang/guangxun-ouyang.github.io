@@ -28,21 +28,6 @@ BBA in Applied Economics with First Class Honors, 2023
 **Yale University**<br>
 Visiting International Student Program, 2021–2022
 
-## Research Interests
-
-Labor economics, Experimental economics
-
-## Working Papers
-
-**Exploiting Fairness Wiggle Room: Implicit Discrimination against Females**<br>
-
-Can people discriminate in hiring while still seeing themselves as fair? In a hiring experiment with 536 participants, I test whether switching between two standards of fairness allows people to favor male candidates. One standard focuses on the decision process and the other on the outcome.
-
-*Presented at the John List Summer Research Program (2025) and the 90th Annual Meeting of the Midwest Economics Association (2026). Scheduled for the [2027 ASSA Annual Meeting](https://www.aeaweb.org/conference/2027/preliminary/2013).*
-
-## Work in Progress
-**Equilibrium Effect of Information Disclosure under Pay Transparency Law**<br>
-
 ## Grants and Awards
 
 **University of Wisconsin–Madison**
