@@ -34,7 +34,7 @@ Visiting International Student Program, 2021–2022
 
 - Department Fellowship, 2025–2027
 - Department Scholarship, 2025–2027
-- Department Presentation Scholarship, 2026
+- Conference Presentation Scholarship, 2026
 - Brite Lab Experimental Research Grant ($3,500), 2026
 
 **Columbia University**
@@ -51,7 +51,7 @@ Visiting International Student Program, 2021–2022
 ## Research Experience
 
 **University of Wisconsin–Madison**
-- Research Assistant in Labor Economics with Alice Wu, May 2026 – August 2026
+- Research Assistant in Labor Economics with Alice Wu, May – August 2026
 
 **Columbia University**
 
@@ -62,18 +62,6 @@ Visiting International Student Program, 2021–2022
 
 - Research Assistant in Platform Economics with Tat-How Teh, September – November 2022
 - Research Assistant in Development Economics with Peng Zhang, March – June 2022
-
-## Teaching Experience
-
-**University of Wisconsin–Madison**<br>
-Principle of Macroeconomics, Fall 2026<br>
-
-**Columbia University**<br>
-Introduction to Econometrics, Fall 2024<br>
-Teaching evaluation 4.75/5
-
-**The Chinese University of Hong Kong, Shenzhen**<br>
-Intermediate Microeconomics, Spring 2023<br>
 
 ## Professional Service
 
