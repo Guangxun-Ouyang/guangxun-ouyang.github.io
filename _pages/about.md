@@ -1,3 +1,12 @@
+---
+permalink: /
+title: "About me"
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
+---
+
 Welcome to my website!
 
 I am a second-year PhD student in Economics at the [University of Wisconsin–Madison](https://econ.wisc.edu/).
