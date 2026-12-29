@@ -139,6 +139,28 @@ exclude:
   - README
   - tmp
   - vendor
+  - "_publications/*-paper-title-number-[1-5].md"
+  - _portfolio/portfolio-1.md
+  - _portfolio/portfolio-2.html
+  - "_posts/*-blog-post-[1-4].md"
+  - _posts/2199-01-01-future-post.md
+  - "_talks/*-talk-[1-3].md"
+  - _talks/2013-03-01-tutorial-1.md
+  - _teaching/2014-spring-teaching-1.md
+  - _teaching/2015-spring-teaching-2.md
+  - _pages/publications.html
+  - _pages/portfolio.html
+  - _pages/talks.html
+  - _pages/talkmap.html
+  - "_pages/*-archive.html"
+  - _pages/archive-layout-with-content.md
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/terms.md
+  - talkmap
+  - files/bibtex1.bib
+  - "files/paper[1-3].pdf"
+  - "files/slides[1-3].pdf"
 keep_files:
   - .git
   - .svn
